@@ -1,4 +1,4 @@
-# Backend — Decameron Hotels API (Laravel 11)
+# Backend — Decameron Hotels API (Laravel 12)
 
 API REST para la gestión de hoteles y sus tipos de habitación.
 

@@ -24,7 +24,7 @@ Aplicación **totalmente RESTful** con front y back **desacoplados**:
 
 | Capa | Tecnología | Ubicación |
 |---|---|---|
-| Backend | **PHP 8.2+ / Laravel 11** (API REST) | `backend/` |
+| Backend | **PHP 8.2+ / Laravel 12** (API REST) | `backend/` |
 | Frontend | **React 18 + Vite** (SPA responsive) | `frontend/` |
 | Base de datos | **PostgreSQL** (dump listo en `database/dump_decameron.sql`) | `database/` |
 | CI | GitHub Actions (PHPUnit + Vitest + build) | `.github/workflows/ci.yml` |
